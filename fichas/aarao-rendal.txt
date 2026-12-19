@@ -12,17 +12,17 @@
 @campo Olhos, pele, cabelo | Azuis · branca · loiros
 @atributo FOR | Força | 20 | +5
 @atributo DES | Destreza | 10 | +0
-@atributo CON | Constituição | 20 | +5
+@atributo CON | Constituição | 22 | +6
 @atributo INT | Inteligência | 8 | -1
 @atributo SAB | Sabedoria | 12 | +1
 @atributo CAR | Carisma | 18 | +4
-@numero Classe de armadura | 20 | o inimigo precisa tirar 20 ou mais para acertar você
+@numero Classe de armadura | 22 | o inimigo precisa tirar 22 ou mais para acertar você
 @numero Bônus de proficiência | +4
 @numero Iniciativa | 1d20+0
 @numero Deslocamento | 9 m | 6 quadrados
 @numero CD das magias | 16 | 8 + proficiência 4 + Carisma 4
 @numero Ataque de magia | 1d20+8
-@recurso Pontos de vida | 156 | descanso curto: cada dado de vida cura 1d10+5
+@recurso Pontos de vida | 168 | descanso curto: cada dado de vida cura 1d10+6
 @recurso Dados de vida (d10) | 12 | descanso longo devolve 6
 @recurso Cura pelas Mãos (pontos) | 60 | volta no descanso longo
 @recurso Sentido Divino | 5 | volta no descanso longo
@@ -33,13 +33,14 @@
 
 == Ataque principal [cartoes]
 Rapieira +2 :: acerto 1d20+11 · dano 2d8+9 :: Acerto: proficiência 4 + Força 5 + arma mágica 2. Dano: 1d8 perfurante da rapieira + 1d8 radiante (Destruição Divina Aprimorada, em todo acerto) + Força 5 + arma 2 + Duelismo 2. Dois ataques por ação de Ataque (Ataque Extra). Crítico no 20 natural: 4d8+9.
+Rapieira +2 com a Égide desperta :: acerto 1d20+13 · dano 2d8+11 :: Só quando você está abaixo da metade da vida (83 PV ou menos). A Égide da Deusa dá +2 no acerto e no dano com a arma. Crítico no 20 natural: 4d8+11. Acima disso, use o ataque normal.
 
 == Testes de resistência [tabela]
 > ● = proficiente. Use sempre a coluna "Com sua aura" enquanto estiver consciente: a Aura de Proteção soma seu Carisma (+4) em todos os seus testes de resistência. Aliados a até 3 m de você também ganham +4 nos deles.
 Atributo | Base | Com sua aura
 ○ Força | 1d20+5 | 1d20+9
 ○ Destreza | 1d20+0 | 1d20+4
-○ Constituição | 1d20+5 | 1d20+9
+○ Constituição | 1d20+6 | 1d20+10
 ○ Inteligência | 1d20-1 | 1d20+3
 ● Sabedoria | 1d20+5 | 1d20+9
 ● Carisma | 1d20+8 | 1d20+12
@@ -124,7 +125,7 @@ Cura pelas Mãos | 60 pontos | Descanso longo | Ação, toque. Cura quantos pont
 Sentido Divino | 5 | Descanso longo | Ação. Até o fim do seu próximo turno você sabe onde está cada celestial, corruptor ou morto-vivo a até 18 m que não esteja em cobertura total, e o tipo dele (não a identidade). Também detecta lugar ou objeto consagrado ou conspurcado.
 Canalizar Divindade | 1 | Descanso curto ou longo | Escolha na hora: Arma Sagrada ou Expulsar o Profano.
 Espaços de magia | 4 de 1º · 3 de 2º · 3 de 3º | Descanso longo | Servem para conjurar magias ou para a Destruição Divina.
-Dados de Vida | 12d10 | Descanso longo devolve 6 | No descanso curto, gaste quantos quiser: cada um cura 1d10+5.
+Dados de Vida | 12d10 | Descanso longo devolve 6 | No descanso curto, gaste quantos quiser: cada um cura 1d10+6.
 
 == Paladino [cartoes]
 Estilo de Luta: Duelismo :: Empunhando uma arma corpo a corpo em uma mão e nenhuma outra arma, +2 no dano. Escudo não atrapalha. Já somado.
@@ -152,7 +153,7 @@ Próximos níveis :: 13º: proficiência +5, primeiro espaço de 4º círculo, m
 
 == Magias: como funciona [texto]
 Você prepara 10 magias da lista de paladino (Carisma 4 + metade do nível 6) e pode trocar a lista a cada descanso longo. As 6 magias de JURAMENTO estão sempre preparadas e não contam nesse limite. Para conjurar, gaste um espaço do círculo da magia ou maior.
-CONCENTRAÇÃO: só uma por vez; conjurar outra encerra a primeira. Ao sofrer dano, teste de Constituição 1d20+9 contra CD 10 ou metade do dano (o que for maior); se falhar, a magia acaba.
+CONCENTRAÇÃO: só uma por vez; conjurar outra encerra a primeira. Ao sofrer dano, teste de Constituição 1d20+10 contra CD 10 ou metade do dano (o que for maior); se falhar, a magia acaba.
 Paladino não tem truques. Componentes: V = fala, S = gestos (precisa de uma mão livre ou do símbolo sagrado), M = material.
 Sua lista de preparadas (10 de 10). 1º círculo: Auxílio Divino, Curar Ferimentos, Destruição Colérica, Destruição Trovejante, Detectar o Bem e Mal, Escudo da Fé. 2º: Marca da Punição. 3º: Aura de Vitalidade, Criar Alimentos, Remover Maldição.
 
@@ -172,7 +173,7 @@ Detectar o Bem e Mal :: concentração · adivinhação · 1 ação · alcance p
 Curar Ferimentos :: evocação · 1 ação · alcance toque · V, S · duração instantânea :: A criatura tocada recupera 1d8+4 pontos de vida. Não funciona em mortos-vivos nem constructos. Em círculo maior: +1d8 por círculo acima do 1º.
   Na mesa: 1º: 1d8+4 · 2º: 2d8+4 · 3º: 3d8+4. Normalmente a Cura pelas Mãos rende mais; guarde os espaços para a Destruição Divina.
 Escudo da Fé :: concentração · abjuração · 1 ação bônus · alcance 18 m · V, S, M (pergaminho com textos sagrados) · duração até 10 min :: Um campo cintilante envolve uma criatura à sua escolha e concede +2 na CA.
-  Na mesa: em você: CA 22. Dura a luta inteira se você mantiver a concentração.
+  Na mesa: em você: CA 24. Dura a luta inteira se você mantiver a concentração.
 
 == Magias de 2º círculo [cartoes]
 Restauração Menor :: juramento · abjuração · 1 ação · alcance toque · V, S · duração instantânea :: Você toca uma criatura e encerra uma doença ou uma condição que a aflige. A condição pode ser: cega, surda, paralisada ou envenenada.
@@ -195,13 +196,13 @@ Remover Maldição :: abjuração · 1 ação · alcance toque · V, S · duraç
   Na mesa: não precisa de teste. Também encerra magias como Rogar Maldição.
 
 == Do 11º para o 12º nível [tabela]
-> De onde vêm os números. No 12º nível o paladino ganha só o Incremento no Valor de Habilidade (Livro do Jogador, tabela O Paladino): +2 em Força. Além disso, 2 pontos saíram de Carisma (20 para 18) e foram para Constituição (18 para 20). PV: 132 do 11º nível + 6 do dado de vida (valor fixo do d10) + 5 de Constituição + 2 do talento Robusto = 145, mais 11 porque o modificador de Constituição subiu de +4 para +5 e isso vale 1 PV por nível já conquistado (Livro do Jogador, capítulo 1, Além do 1º Nível) = 156. Se a sua mesa rola o dado, use 143 + 1d10+7 no lugar de 156. Magias: com Carisma +4 o limite continua em 10, então o Círculo Mágico saiu da lista; troque à vontade em um descanso longo.
+> De onde vêm os números. No 12º nível o paladino ganha só o Incremento no Valor de Habilidade (Livro do Jogador, tabela O Paladino): +2 em Força. Além disso, 2 pontos saíram de Carisma (20 para 18) e foram para Constituição (18 para 20), e a Égide da Deusa soma +2 de Constituição (22) e +2 de CA (22). PV: 132 do 11º nível + 6 do dado de vida (valor fixo do d10) + 6 de Constituição + 2 do talento Robusto = 146, mais 22 porque o modificador de Constituição subiu de +4 para +6 e isso vale 1 PV por ponto e por nível já conquistado (Livro do Jogador, capítulo 1, Além do 1º Nível) = 168. Se a sua mesa rola o dado, use 154 + 1d10+8 no lugar de 168. Sem a Égide (sem sintonia ou sem o escudo), volte para Constituição 20, CA 20 e 156 PV. Magias: com Carisma +4 o limite continua em 10, então o Círculo Mágico saiu da lista; troque à vontade em um descanso longo.
 Item | Nível 11 | Nível 12
 Nível de paladino | 11 | 12
 Força | 18 (+4) | 20 (+5)
-Constituição | 18 (+4) | 20 (+5)
+Constituição | 18 (+4) | 22 (+6), com a Égide da Deusa
 Carisma | 20 (+5) | 18 (+4)
-Pontos de Vida máximos | 132 | 156
+Pontos de Vida máximos | 132 | 168
 Dados de Vida | 11d10 | 12d10
 Acerto da Rapieira +2 | 1d20+10 | 1d20+11
 Dano da Rapieira +2 | 2d8+8 | 2d8+9
@@ -215,19 +216,20 @@ Capacidade de carga (Força x 7,5 kg) | 135 kg | 150 kg
 Bônus de proficiência | +4 | +4 (igual)
 Espaços de magia | 4/3/3 | 4/3/3 (igual)
 CD das magias e ataque de magia | 17 e +9 | 16 e +8
-Classe de Armadura | 20 | 20 (igual)
+Classe de Armadura | 20 | 22, com a Égide da Deusa
 
 == Equipamento [tabela]
-> Sintonização: 1 de 3 itens (o colar). CA 20: é o valor das suas duas fichas; as Talas dão 17 e os outros 3 pontos vêm de bônus que não aparecem no inventário do Foundry (um escudo daria +2).
+> Sintonização: 2 de 3 itens (o colar e a Égide da Deusa). CA 22: os 20 das suas duas fichas + 2 da Égide da Deusa. As Talas dão 17; os outros 3 pontos dos 20 vêm de bônus que não aparecem no inventário do Foundry.
 Item | O que faz
 Rapieira +2 | Arma marcial, acuidade, 1d8 perfurante. Mágica: +2 no acerto e no dano. Com Força e Destreza à escolha, você usa Força (+5).
 Armadura de Talas | Armadura pesada, CA base 17, exige Força 15, desvantagem em Furtividade. Não soma Destreza.
+Égide da Deusa | Armadura (escudo), lendário, exige sintonização. Um escudo cravejado de pedras preciosas, representando o busto da Deusa das Lágrimas. Reage quando seu portador está em perigo. +2 de bônus na CA e +2 de Constituição (já somados). Quando seus pontos de vida caem abaixo da metade (83 PV ou menos): resistência a dano cortante, concussivo e perfurante (você sofre só metade) e +2 nas jogadas de ataque e de dano com a sua arma (1d20+13 e 2d8+11).
 Colar de Adaptação | Item maravilhoso, incomum, exige sintonização. Você respira normalmente em qualquer ambiente e tem vantagem em testes de resistência contra gases e vapores nocivos (névoa mortal, névoa fétida, venenos inalados e o sopro de alguns dragões).
 Símbolo sagrado | Foco de conjuração das magias de paladino.
 Dinheiro | 5.000 po.
 
 == Regras gerais [cartoes]
-Descanso curto (1 hora) :: Gaste Dados de Vida para curar (1d10+5 cada) e recupere o Canalizar Divindade.
+Descanso curto (1 hora) :: Gaste Dados de Vida para curar (1d10+6 cada) e recupere o Canalizar Divindade.
 Descanso longo (8 horas) :: Recupera todos os PV, todos os espaços de magia, Cura pelas Mãos, Sentido Divino, Canalizar Divindade e 6 Dados de Vida. Pode trocar as magias preparadas.
 Cair a 0 PV :: Você fica inconsciente e suas auras desligam. No início de cada turno role 1d20 puro: 10 ou mais é sucesso, 9 ou menos é falha. 3 sucessos estabilizam, 3 falhas matam. 1 natural conta como 2 falhas; 20 natural faz você voltar com 1 PV. Sofrer dano a 0 PV é 1 falha (crítico, 2). Qualquer cura acorda você.
 Condições que você mais vai ver :: Caído: ataques corpo a corpo contra ele têm vantagem; levantar custa metade do deslocamento. Amedrontado: desvantagem em ataques e testes enquanto vê a fonte do medo; não se aproxima dela. Enfeitiçado: não ataca quem o enfeitiçou. Paralisado: não age, falha em Força e Destreza, ataques contra ele têm vantagem e todo acerto a até 1,5 m é crítico. Agarrado: deslocamento 0.
