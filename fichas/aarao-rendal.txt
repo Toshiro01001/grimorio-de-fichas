@@ -8,7 +8,7 @@
 @campo Antecedente | Soldado
 @campo Tendência | Leal e Bom
 @campo Idade | 27 anos
-@campo Altura e peso | 1,84 m · 100 kg
+@campo Altura e peso | 1,90 m · 100 kg
 @campo Olhos, pele, cabelo | Azuis · branca · loiros
 @atributo FOR | Força | 20 | +5
 @atributo DES | Destreza | 10 | +0
