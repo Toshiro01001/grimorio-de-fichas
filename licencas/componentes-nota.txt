@@ -4,5 +4,9 @@ Nome em pontos no rodapé: "Halftone Wordmark Footer", do ProfitizeBuild (profit
 Cartas que brilham ao inclinar: "Holo Trading Card", do ProfitizeBuild.
 Leque de cartas do topo: "Card Fan Carousel", do ProfitizeBuild.
 Os dados 3D foram feitos à mão para este site, com three.js.
+Mesa de dados com física: "Physics Drop", do GetLayers, com matter-js.
+Retrato de arquivo da ficha de Ordem Paranormal: "Dither Reveal", do GetLayers.
+Título em brasas do topo: "Particle Type", variante Ember, do GetLayers.
+Cursor do site: "Dot & Ring", da ferramenta Custom Cursors do GetLayers.
 Todos foram adaptados para este site. O código-fonte fica no repositório privado; aqui vai só a página compilada.
 Revisão de estilo com o método "unslop", de Damir Sokolovsky (licença CC BY 4.0).

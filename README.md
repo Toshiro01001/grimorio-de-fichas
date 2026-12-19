@@ -14,7 +14,7 @@ Minhas fichas de RPG num lugar só, prontas para usar na mesa: abro a ficha no c
 
 Cada sistema tem o seu visual: pergaminho para D&D, dossiê com tarja vermelha para Ordem Paranormal.
 
-Na estante, cada ficha é uma carta que brilha quando inclino. Os dados rolam em 3D e param com o número sorteado virado para a frente. Em aparelho fraco ou com "menos movimento" ligado, o site troca tudo isso por uma versão parada e leve.
+Na estante, cada ficha é uma carta que brilha quando inclino. Os dados rolam em 3D e param com o número sorteado virado para a frente. Dá para virar cada carta para ver os números no verso, arremessar os dados numa mesa com física e, nas fichas de Ordem Paranormal, revelar a foto de arquivo passando o cursor. Em aparelho fraco ou com "menos movimento" ligado, o site troca tudo isso por uma versão parada e leve.
 
 | Ficha de D&D | Ficha de Ordem Paranormal | No celular |
 |---|---|---|
