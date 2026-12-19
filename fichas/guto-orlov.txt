@@ -1,0 +1,89 @@
+@sistema dnd5e
+@nome Guto Orlov
+@linha Bárbaro 20 · Humano
+@frase A vida é pros fortes.
+@campo Raça | Humano
+@campo Classe e nível | Bárbaro 20
+@campo Idade | 40 anos
+@campo Altura | 205 cm (6'9")
+@campo Peso | 140 kg
+@campo Visão | 16
+@campo Inspiração | 0
+@campo Exaustão | 0
+@campo Ouro | 21.570 PO
+@atributo FOR | Força | 24 | +7
+@atributo DES | Destreza | 20 | +5
+@atributo CON | Constituição | 24 | +7
+@atributo SAB | Sabedoria | 10 | +0
+@atributo INT | Inteligência | 8 | -1
+@atributo CAR | Carisma | 16 | +3
+@numero Classe de armadura | 24
+@numero Bônus de proficiência | +6
+@numero Iniciativa | 1d20+10
+@numero Deslocamento | 12 m
+@recurso Pontos de vida | 325
+@recurso Dados de vida | 20
+
+== Combate [tabela]
+> Proficiente nos testes de Força, Destreza e Constituição (marcados com * na ficha original).
+Situação | Rolagem | Observação
+Acertar | 1d20+15 | Ataque com a Espada Decepadora
+Dano | 2d6+11 | Mais 10 quando usar o Mestre de armas grandes
+Crítico no 20 | 74 de dano | Valor anotado na ficha
+Em fúria | 2 ataques | Dois ataques na ação
+Reação | 1 ataque | Retaliação ou Sentinela
+
+== Habilidades [lista]
+Mestre de armas grandes
+Robusto
+Sentinela
+Alerta
+Atleta
+Combate com armas grandes
+Fúria
+Ataque descuidado
+Sentido de perigo
+Retaliação
+Frenesi
+Presença Intimidante :: CD 17
+
+== Perícias [tabela]
+Perícia | 1d20 +
+Atletismo | 1d20+13
+Intimidação | 1d20+9
+Percepção | 1d20+6
+Natureza | 1d20+6
+Sobrevivência | 1d20+6
+
+== Proficiências e línguas [lista]
+Veículos terrestres :: proficiência
+Kit de jogos :: proficiência
+Comum :: língua
+Anão :: língua
+
+== Inventário [lista]
+Espada Decepadora (+2)
+Anel da proteção
+Trombeta do Valhalla (prata)
+Manto da proteção
+Arco curto +1 :: 1d6 de dano
+Munição +1
+Anel do calor :: resistência a frio, até -40 °C
+Machado de Stilgard +1
+Mapa de Krasnoiarski (completo)
+Armadura leve +2
+
+== Itens mágicos [cartoes]
+Espada Decepadora :: Arma (qualquer espada que cause dano cortante), muito rara, requer sintonização :: Quando você ataca um objeto com esta espada mágica e atinge, maximize o dado de dano da arma contra o alvo.
+  Quando você ataca uma criatura com esta arma e rola um 20 na jogada de ataque, o alvo sofre 14 de dano cortante extra. Então role outro d20. Se você rolar um 20, você decepa um dos membros do alvo, com o efeito de tal perda sendo determinado pelo Mestre. Se a criatura não tiver um membro para ser decepado, você arranca uma porção do corpo dela, no lugar.
+  Além disso, você pode falar a palavra de comando da espada para fazer a lâmina emitir luz plena num raio de 3 metros e penumbra por mais 3 metros adicionais. Dizer a palavra de comando novamente ou embainhar a espada apaga a luz.
+Espada Vorpal (item que eu quero) :: Arma (qualquer espada que cause dano cortante), lendária, requer sintonização :: Você recebe +3 de bônus nas jogadas de ataque e dano feitas com esta arma mágica. Além disso, a arma ignora resistência a dano cortante.
+  Quando você atacar uma criatura que tenha pelo menos uma cabeça com esta arma e rolar um 20 na jogada de ataque, você arranca uma das cabeças da criatura. A criatura morre se não puder sobreviver sem a cabeça perdida.
+  Uma criatura é imune a esse efeito se for imune a dano cortante, não tenha ou precise de uma cabeça, possua ações lendárias ou o Mestre decida que a criatura é muito grande para que sua cabeça seja decepada por esta arma. Tal criatura, ao invés, receberia 6d8 de dano cortante extra pelo ataque.
+
+== Informações [lista]
+Ain :: Eldia
+Hakshess
+Guto Beliari
+Despertar a aura de Zephir :: uma caminhada até as montanhas de ossos
+Minerva Beliari :: personagem bárbaro da Laura

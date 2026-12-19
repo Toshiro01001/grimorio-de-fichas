@@ -1,0 +1,3 @@
+Título animado: "Blur In", da ferramenta Text Animations do GetLayers (getlayers.ai).
+Nome em pontos no rodapé: "Halftone Wordmark Footer", do ProfitizeBuild (profitize.com.br/build).
+Os dois foram adaptados para este site. O código-fonte fica no repositório privado; aqui vai só a página compilada.

@@ -1,0 +1,2 @@
+Textura LL-TEXTURE 36 (poeira)
+Veio do pack de texturas do Inverse for Designers (inversedg.com), assinatura do Rodrigo Jr. No site entra só uma versão reduzida e invertida. O original não está neste repositório.
