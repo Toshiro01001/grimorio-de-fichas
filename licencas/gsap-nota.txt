@@ -1,0 +1,2 @@
+GSAP 3.15.0 (gsap.com)
+Anima o leque de cartas do topo. Licença padrão "no charge" da GSAP: https://gsap.com/standard-license

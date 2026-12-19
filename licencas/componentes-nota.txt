@@ -1,3 +1,8 @@
 Título animado: "Blur In", da ferramenta Text Animations do GetLayers (getlayers.ai).
+Fundo de brasas do topo: cena "Hearth Embers", do GetLayers (getlayers.ai).
 Nome em pontos no rodapé: "Halftone Wordmark Footer", do ProfitizeBuild (profitize.com.br/build).
-Os dois foram adaptados para este site. O código-fonte fica no repositório privado; aqui vai só a página compilada.
+Cartas que brilham ao inclinar: "Holo Trading Card", do ProfitizeBuild.
+Leque de cartas do topo: "Card Fan Carousel", do ProfitizeBuild.
+Os dados 3D foram feitos à mão para este site, com three.js.
+Todos foram adaptados para este site. O código-fonte fica no repositório privado; aqui vai só a página compilada.
+Revisão de estilo com o método "unslop", de Damir Sokolovsky (licença CC BY 4.0).
