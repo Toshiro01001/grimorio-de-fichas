@@ -12,20 +12,20 @@
 @campo Olhos, pele, cabelo | Azuis · branca · loiros
 @atributo FOR | Força | 20 | +5
 @atributo DES | Destreza | 10 | +0
-@atributo CON | Constituição | 18 | +4
+@atributo CON | Constituição | 20 | +5
 @atributo INT | Inteligência | 8 | -1
 @atributo SAB | Sabedoria | 12 | +1
-@atributo CAR | Carisma | 20 | +5
+@atributo CAR | Carisma | 18 | +4
 @numero Classe de armadura | 20 | o inimigo precisa tirar 20 ou mais para acertar você
 @numero Bônus de proficiência | +4
 @numero Iniciativa | 1d20+0
 @numero Deslocamento | 9 m | 6 quadrados
-@numero CD das magias | 17 | 8 + proficiência 4 + Carisma 5
-@numero Ataque de magia | 1d20+9
-@recurso Pontos de vida | 144 | descanso curto: cada dado de vida cura 1d10+4
+@numero CD das magias | 16 | 8 + proficiência 4 + Carisma 4
+@numero Ataque de magia | 1d20+8
+@recurso Pontos de vida | 156 | descanso curto: cada dado de vida cura 1d10+5
 @recurso Dados de vida (d10) | 12 | descanso longo devolve 6
 @recurso Cura pelas Mãos (pontos) | 60 | volta no descanso longo
-@recurso Sentido Divino | 6 | volta no descanso longo
+@recurso Sentido Divino | 5 | volta no descanso longo
 @recurso Canalizar Divindade | 1 | volta no descanso curto ou longo
 @recurso Espaços de 1º círculo | 4 | volta no descanso longo
 @recurso Espaços de 2º círculo | 3 | volta no descanso longo
@@ -35,14 +35,14 @@
 Rapieira +2 :: acerto 1d20+11 · dano 2d8+9 :: Acerto: proficiência 4 + Força 5 + arma mágica 2. Dano: 1d8 perfurante da rapieira + 1d8 radiante (Destruição Divina Aprimorada, em todo acerto) + Força 5 + arma 2 + Duelismo 2. Dois ataques por ação de Ataque (Ataque Extra). Crítico no 20 natural: 4d8+9.
 
 == Testes de resistência [tabela]
-> ● = proficiente. Use sempre a coluna "Com sua aura" enquanto estiver consciente: a Aura de Proteção soma seu Carisma (+5) em todos os seus testes de resistência. Aliados a até 3 m de você também ganham +5 nos deles.
+> ● = proficiente. Use sempre a coluna "Com sua aura" enquanto estiver consciente: a Aura de Proteção soma seu Carisma (+4) em todos os seus testes de resistência. Aliados a até 3 m de você também ganham +4 nos deles.
 Atributo | Base | Com sua aura
-○ Força | 1d20+5 | 1d20+10
-○ Destreza | 1d20+0 | 1d20+5
-○ Constituição | 1d20+4 | 1d20+9
-○ Inteligência | 1d20-1 | 1d20+4
-● Sabedoria | 1d20+5 | 1d20+10
-● Carisma | 1d20+9 | 1d20+14
+○ Força | 1d20+5 | 1d20+9
+○ Destreza | 1d20+0 | 1d20+4
+○ Constituição | 1d20+5 | 1d20+9
+○ Inteligência | 1d20-1 | 1d20+3
+● Sabedoria | 1d20+5 | 1d20+9
+● Carisma | 1d20+8 | 1d20+12
 
 == Perícias [tabela]
 > ● = proficiente (soma +4). * Furtividade: a Armadura de Talas impõe desvantagem (role 2d20 e fique com o menor).
@@ -51,17 +51,17 @@ Perícia | Atr. | 1d20 +
 ○ Adestrar Animais | SAB | 1d20+1
 ○ Arcanismo | INT | 1d20-1
 ● Atletismo | FOR | 1d20+9
-○ Atuação | CAR | 1d20+5
-● Enganação | CAR | 1d20+9
+○ Atuação | CAR | 1d20+4
+● Enganação | CAR | 1d20+8
 ○ Furtividade* | DES | 1d20+0
 ○ História | INT | 1d20-1
-● Intimidação | CAR | 1d20+9
+● Intimidação | CAR | 1d20+8
 ○ Intuição | SAB | 1d20+1
 ○ Investigação | INT | 1d20-1
 ○ Medicina | SAB | 1d20+1
 ○ Natureza | INT | 1d20-1
 ● Percepção | SAB | 1d20+5
-○ Persuasão | CAR | 1d20+5
+○ Persuasão | CAR | 1d20+4
 ○ Prestidigitação | DES | 1d20+0
 ● Religião | INT | 1d20+3
 ○ Sobrevivência | SAB | 1d20+1
@@ -106,7 +106,7 @@ Sentinela (talento): sua reação :: Ataque de oportunidade: quando um inimigo s
   Se esse ataque acertar, o deslocamento do inimigo vira 0 até o fim do turno. Ele fica preso ao seu lado.
   Inimigos provocam seu ataque de oportunidade mesmo usando Desengajar.
   Quando uma criatura a até 1,5 m de você atacar outro alvo que não você (e esse alvo não tiver Sentinela), você pode usar a reação para dar um ataque corpo a corpo nela.
-Arma Sagrada (Canalizar Divindade) :: Ação. Por 1 minuto soma Carisma no acerto: 1d20+16. A rapieira emite luz plena em 6 m e penumbra por mais 6 m. Acaba se você soltar a arma ou cair inconsciente. 1 uso, volta em descanso curto ou longo.
+Arma Sagrada (Canalizar Divindade) :: Ação. Por 1 minuto soma Carisma no acerto: 1d20+15. A rapieira emite luz plena em 6 m e penumbra por mais 6 m. Acaba se você soltar a arma ou cair inconsciente. 1 uso, volta em descanso curto ou longo.
 Vantagem, desvantagem e crítico :: Vantagem: role 2d20, fique com o maior. Desvantagem: fique com o menor. Uma cancela a outra. 20 natural: acerta sempre e é crítico. 1 natural: erra sempre.
 
 == O que cabe no seu turno [tabela]
@@ -121,26 +121,26 @@ Grátis | Destruição Divina ao acertar · falar · sacar ou guardar a arma (1 
 == Recursos que se gastam [tabela]
 Recurso | Usos | Recupera em | O que faz
 Cura pelas Mãos | 60 pontos | Descanso longo | Ação, toque. Cura quantos pontos você quiser tirar do poço. Ou gaste 5 pontos para curar uma doença ou neutralizar um veneno (pode curar várias de uma vez, 5 pontos cada). Não funciona em mortos-vivos e constructos.
-Sentido Divino | 6 | Descanso longo | Ação. Até o fim do seu próximo turno você sabe onde está cada celestial, corruptor ou morto-vivo a até 18 m que não esteja em cobertura total, e o tipo dele (não a identidade). Também detecta lugar ou objeto consagrado ou conspurcado.
+Sentido Divino | 5 | Descanso longo | Ação. Até o fim do seu próximo turno você sabe onde está cada celestial, corruptor ou morto-vivo a até 18 m que não esteja em cobertura total, e o tipo dele (não a identidade). Também detecta lugar ou objeto consagrado ou conspurcado.
 Canalizar Divindade | 1 | Descanso curto ou longo | Escolha na hora: Arma Sagrada ou Expulsar o Profano.
 Espaços de magia | 4 de 1º · 3 de 2º · 3 de 3º | Descanso longo | Servem para conjurar magias ou para a Destruição Divina.
-Dados de Vida | 12d10 | Descanso longo devolve 6 | No descanso curto, gaste quantos quiser: cada um cura 1d10+4.
+Dados de Vida | 12d10 | Descanso longo devolve 6 | No descanso curto, gaste quantos quiser: cada um cura 1d10+5.
 
 == Paladino [cartoes]
 Estilo de Luta: Duelismo :: Empunhando uma arma corpo a corpo em uma mão e nenhuma outra arma, +2 no dano. Escudo não atrapalha. Já somado.
-Conjuração :: Atributo: Carisma. CD das magias 17 (8 + 4 + 5). Ataque de magia +9. Foco: símbolo sagrado.
+Conjuração :: Atributo: Carisma. CD das magias 16 (8 + 4 + 4). Ataque de magia +8. Foco: símbolo sagrado.
 Destruição Divina :: Ao acertar corpo a corpo com arma, gaste um espaço: 2d8 radiante no 1º círculo, +1d8 por círculo acima (máx. 5d8), +1d8 contra morto-vivo ou corruptor.
 Saúde Divina :: Imune a doenças.
 Ataque Extra :: Dois ataques na ação de Ataque.
-Aura de Proteção (3 m) :: Você e aliados a até 3 m somam +5 (seu Carisma) em todos os testes de resistência. Precisa estar consciente.
+Aura de Proteção (3 m) :: Você e aliados a até 3 m somam +4 (seu Carisma) em todos os testes de resistência. Precisa estar consciente.
 Aura de Coragem (3 m) :: Você e aliados a até 3 m não podem ser amedrontados enquanto você estiver consciente.
 Destruição Divina Aprimorada :: Todo acerto corpo a corpo com arma causa +1d8 radiante, sem gastar nada. Soma com a Destruição Divina.
 Incremento no Valor de Habilidade :: novo no 12º :: +2 em um atributo ou +1 em dois (máx. 20). Escolhido: Força 18 → 20.
 
 == Juramento de Devoção [cartoes]
 Dogmas :: Honestidade, Coragem, Compaixão, Honra e Dever.
-Arma Sagrada (Canalizar Divindade) :: Ação. 1 minuto: +5 no acerto com a arma empunhada, luz plena 6 m + penumbra 6 m, e a arma conta como mágica.
-Expulsar o Profano (Canalizar Divindade) :: Ação. Cada corruptor ou morto-vivo a até 9 m que possa ver ou ouvir você faz teste de Sabedoria CD 17. Se falhar, fica expulso por 1 minuto ou até sofrer dano: gasta o turno fugindo, não chega a menos de 9 m de você, não usa reações e só pode usar Disparada ou tentar escapar de algo que o prenda (sem ter para onde ir, pode Esquivar).
+Arma Sagrada (Canalizar Divindade) :: Ação. 1 minuto: +4 no acerto com a arma empunhada, luz plena 6 m + penumbra 6 m, e a arma conta como mágica.
+Expulsar o Profano (Canalizar Divindade) :: Ação. Cada corruptor ou morto-vivo a até 9 m que possa ver ou ouvir você faz teste de Sabedoria CD 16. Se falhar, fica expulso por 1 minuto ou até sofrer dano: gasta o turno fugindo, não chega a menos de 9 m de você, não usa reações e só pode usar Disparada ou tentar escapar de algo que o prenda (sem ter para onde ir, pode Esquivar).
 Aura de Devoção (3 m) :: Você e aliados a até 3 m não podem ser enfeitiçados enquanto você estiver consciente.
 Magias de Juramento :: Sempre preparadas, não contam no limite: Proteção contra o Bem e Mal, Santuário, Restauração Menor, Zona da Verdade, Sinal de Esperança, Dissipar Magia.
 
@@ -151,33 +151,33 @@ Soldado :: antecedente :: Perícias Atletismo e Intimidação, proficiência com
 Próximos níveis :: 13º: proficiência +5, primeiro espaço de 4º círculo, magias Movimentação Livre e Guardião da Fé. 14º: Toque Purificador. 15º: Pureza de Espírito. 16º: novo Incremento de Habilidade.
 
 == Magias: como funciona [texto]
-Você prepara 11 magias da lista de paladino (Carisma 5 + metade do nível 6) e pode trocar a lista a cada descanso longo. As 6 magias de JURAMENTO estão sempre preparadas e não contam nesse limite. Para conjurar, gaste um espaço do círculo da magia ou maior.
+Você prepara 10 magias da lista de paladino (Carisma 4 + metade do nível 6) e pode trocar a lista a cada descanso longo. As 6 magias de JURAMENTO estão sempre preparadas e não contam nesse limite. Para conjurar, gaste um espaço do círculo da magia ou maior.
 CONCENTRAÇÃO: só uma por vez; conjurar outra encerra a primeira. Ao sofrer dano, teste de Constituição 1d20+9 contra CD 10 ou metade do dano (o que for maior); se falhar, a magia acaba.
 Paladino não tem truques. Componentes: V = fala, S = gestos (precisa de uma mão livre ou do símbolo sagrado), M = material.
-Sua lista de preparadas (11 de 11). 1º círculo: Auxílio Divino, Curar Ferimentos, Destruição Colérica, Destruição Trovejante, Detectar o Bem e Mal, Escudo da Fé. 2º: Marca da Punição. 3º: Aura de Vitalidade, Criar Alimentos, Remover Maldição, Círculo Mágico.
+Sua lista de preparadas (10 de 10). 1º círculo: Auxílio Divino, Curar Ferimentos, Destruição Colérica, Destruição Trovejante, Detectar o Bem e Mal, Escudo da Fé. 2º: Marca da Punição. 3º: Aura de Vitalidade, Criar Alimentos, Remover Maldição.
 
 == Magias de 1º círculo [cartoes]
 Proteção contra o Bem e Mal :: juramento · concentração · abjuração · 1 ação · alcance toque · V, S, M (água benta ou pó de prata e ferro, consumidos) · duração até 10 min :: Uma criatura voluntária que você tocar fica protegida contra aberrações, celestiais, corruptores, elementais, fadas e mortos-vivos. Essas criaturas têm desvantagem nos ataques contra o alvo, e o alvo não pode ser enfeitiçado, amedrontado ou possuído por elas. Se já estiver sob um desses efeitos vindo delas, ganha vantagem em qualquer novo teste de resistência contra o efeito.
   Na mesa: antes de enfrentar demônios, mortos-vivos ou fadas, coloque em você ou no aliado mais visado.
-Destruição Colérica :: concentração · evocação · 1 ação bônus · alcance pessoal · V · duração até 1 minuto :: No próximo ataque corpo a corpo com arma que acertar enquanto a magia durar, cause +1d6 de dano psíquico. Se o alvo for uma criatura, ele faz teste de Sabedoria CD 17 ou fica amedrontado por você até a magia acabar. Com uma ação, a criatura pode repetir o teste de Sabedoria para encerrar a magia.
+Destruição Colérica :: concentração · evocação · 1 ação bônus · alcance pessoal · V · duração até 1 minuto :: No próximo ataque corpo a corpo com arma que acertar enquanto a magia durar, cause +1d6 de dano psíquico. Se o alvo for uma criatura, ele faz teste de Sabedoria CD 16 ou fica amedrontado por você até a magia acabar. Com uma ação, a criatura pode repetir o teste de Sabedoria para encerrar a magia.
   Na mesa: amedrontado = desvantagem em ataques e testes enquanto vê você, e não pode se aproximar. Ótima contra um chefe.
-Destruição Trovejante :: concentração · evocação · 1 ação bônus · alcance pessoal · V · duração até 1 minuto :: No primeiro ataque corpo a corpo com arma que acertar enquanto a magia durar, a arma é envolta por trovões audíveis a até 90 m e causa +2d6 de dano trovejante. Se o alvo for uma criatura, ele faz teste de Força CD 17 ou é empurrado 3 m para longe e cai no chão.
+Destruição Trovejante :: concentração · evocação · 1 ação bônus · alcance pessoal · V · duração até 1 minuto :: No primeiro ataque corpo a corpo com arma que acertar enquanto a magia durar, a arma é envolta por trovões audíveis a até 90 m e causa +2d6 de dano trovejante. Se o alvo for uma criatura, ele faz teste de Força CD 16 ou é empurrado 3 m para longe e cai no chão.
   Na mesa: derruba o alvo: seus aliados corpo a corpo atacam com vantagem. Faz muito barulho.
-Santuário :: juramento · abjuração · 1 ação bônus · alcance 9 m · V, S, M (um pequeno espelho de prata) · duração 1 minuto :: Você protege uma criatura. Quem tentar atacá-la ou usar magia que cause dano nela precisa antes passar em um teste de Sabedoria CD 17. Se falhar, tem de escolher outro alvo ou perde o ataque ou a magia. Não protege contra efeitos de área. Acaba se a criatura protegida atacar ou conjurar magia que afete um inimigo.
+Santuário :: juramento · abjuração · 1 ação bônus · alcance 9 m · V, S, M (um pequeno espelho de prata) · duração 1 minuto :: Você protege uma criatura. Quem tentar atacá-la ou usar magia que cause dano nela precisa antes passar em um teste de Sabedoria CD 16. Se falhar, tem de escolher outro alvo ou perde o ataque ou a magia. Não protege contra efeitos de área. Acaba se a criatura protegida atacar ou conjurar magia que afete um inimigo.
   Na mesa: salva um aliado caído ou um conjurador frágil. Não exige concentração.
 Auxílio Divino :: concentração · evocação · 1 ação bônus · alcance pessoal · V, S · duração até 1 minuto :: Sua oração enche você de radiação divina. Até o fim da magia, cada ataque com arma que acertar causa +1d4 de dano radiante.
   Na mesa: vale para os dois ataques de todo turno. Boa em lutas longas contra muitos inimigos.
 Detectar o Bem e Mal :: concentração · adivinhação · 1 ação · alcance pessoal · V, S · duração até 10 min :: Você sabe se há aberração, celestial, corruptor, elemental, fada ou morto-vivo a até 9 m e onde ele está. Também percebe local ou objeto consagrado ou profanado magicamente nesse raio. Atravessa a maioria das barreiras, mas é bloqueada por 30 cm de rocha, 2,5 cm de metal comum, uma fina camada de chumbo ou 90 cm de madeira ou terra.
   Na mesa: dura mais que o Sentido Divino (10 min contra 1 turno), mas alcança só 9 m e gasta espaço.
-Curar Ferimentos :: evocação · 1 ação · alcance toque · V, S · duração instantânea :: A criatura tocada recupera 1d8+5 pontos de vida. Não funciona em mortos-vivos nem constructos. Em círculo maior: +1d8 por círculo acima do 1º.
-  Na mesa: 1º: 1d8+5 · 2º: 2d8+5 · 3º: 3d8+5. Normalmente a Cura pelas Mãos rende mais; guarde os espaços para a Destruição Divina.
+Curar Ferimentos :: evocação · 1 ação · alcance toque · V, S · duração instantânea :: A criatura tocada recupera 1d8+4 pontos de vida. Não funciona em mortos-vivos nem constructos. Em círculo maior: +1d8 por círculo acima do 1º.
+  Na mesa: 1º: 1d8+4 · 2º: 2d8+4 · 3º: 3d8+4. Normalmente a Cura pelas Mãos rende mais; guarde os espaços para a Destruição Divina.
 Escudo da Fé :: concentração · abjuração · 1 ação bônus · alcance 18 m · V, S, M (pergaminho com textos sagrados) · duração até 10 min :: Um campo cintilante envolve uma criatura à sua escolha e concede +2 na CA.
   Na mesa: em você: CA 22. Dura a luta inteira se você mantiver a concentração.
 
 == Magias de 2º círculo [cartoes]
 Restauração Menor :: juramento · abjuração · 1 ação · alcance toque · V, S · duração instantânea :: Você toca uma criatura e encerra uma doença ou uma condição que a aflige. A condição pode ser: cega, surda, paralisada ou envenenada.
   Na mesa: tirar a paralisia de um aliado no meio do combate costuma decidir a luta.
-Zona da Verdade :: juramento · encantamento · 1 ação · alcance 18 m · V, S · duração 10 minutos :: Cria uma esfera de 4,5 m de raio protegida contra enganação. Toda criatura que entrar na área pela primeira vez em um turno, ou começar o turno nela, faz teste de Carisma CD 17. Se falhar, não consegue mentir deliberadamente enquanto estiver ali. Você sabe quem passou e quem falhou. A criatura afetada sabe da magia e pode se recusar a responder ou ser evasiva, desde que não minta.
+Zona da Verdade :: juramento · encantamento · 1 ação · alcance 18 m · V, S · duração 10 minutos :: Cria uma esfera de 4,5 m de raio protegida contra enganação. Toda criatura que entrar na área pela primeira vez em um turno, ou começar o turno nela, faz teste de Carisma CD 16. Se falhar, não consegue mentir deliberadamente enquanto estiver ali. Você sabe quem passou e quem falhou. A criatura afetada sabe da magia e pode se recusar a responder ou ser evasiva, desde que não minta.
   Na mesa: interrogatório. Faça perguntas diretas de sim ou não para fugir das respostas evasivas. Não exige concentração.
 Marca da Punição :: concentração · evocação · 1 ação bônus · alcance pessoal · V · duração até 1 minuto :: Na próxima vez que acertar uma criatura com um ataque com arma, cause +2d6 de dano radiante. O alvo fica visível se estava invisível, emite penumbra em 1,5 m e não pode ficar invisível até a magia acabar. Em círculo maior: +1d6 por círculo acima do 2º.
   Na mesa: sua melhor soma de dano. Com espaço de 3º: +3d6. Revela inimigos invisíveis.
@@ -188,31 +188,33 @@ Aura de Vitalidade :: concentração · evocação · 1 ação · alcance pessoa
 Criar Alimentos :: conjuração · 1 ação · alcance 9 m · V, S · duração instantânea :: Cria 25 kg de comida e 100 litros de água no solo ou em recipientes, o bastante para sustentar até 15 humanoides ou 5 montarias por 24 horas. A comida é insossa, mas nutritiva, e estraga após 24 horas. A água é limpa e não estraga.
   Na mesa: resolve viagem longa, cerco ou masmorra sem suprimentos.
 Sinal de Esperança :: juramento · concentração · abjuração · 1 ação · alcance 9 m · V, S · duração até 1 minuto :: Escolha quantas criaturas quiser dentro do alcance. Cada uma tem vantagem em testes de resistência de Sabedoria e em testes de resistência contra a morte, e recupera o máximo de pontos de vida possível em qualquer cura.
-  Na mesa: com ela, cada cura da Aura de Vitalidade vira 12 fixos e Curar Ferimentos de 1º vira 13. Mas as duas pedem concentração: alguém do grupo precisa manter uma delas.
-Dissipar Magia :: juramento · abjuração · 1 ação · alcance 36 m · V, S · duração instantânea :: Escolha uma criatura, objeto ou efeito mágico. Toda magia de 3º círculo ou menor no alvo termina. Para cada magia de 4º círculo ou maior, role 1d20+5 (seu Carisma) contra CD 10 + o círculo da magia; se passar, ela termina. Em círculo maior: dissipa automaticamente magias de círculo igual ou menor ao do espaço usado.
-  Na mesa: contra magia de 5º círculo: precisa de 15 no total, ou seja, 10 ou mais no dado.
+  Na mesa: com ela, cada cura da Aura de Vitalidade vira 12 fixos e Curar Ferimentos de 1º vira 12. Mas as duas pedem concentração: alguém do grupo precisa manter uma delas.
+Dissipar Magia :: juramento · abjuração · 1 ação · alcance 36 m · V, S · duração instantânea :: Escolha uma criatura, objeto ou efeito mágico. Toda magia de 3º círculo ou menor no alvo termina. Para cada magia de 4º círculo ou maior, role 1d20+4 (seu Carisma) contra CD 10 + o círculo da magia; se passar, ela termina. Em círculo maior: dissipa automaticamente magias de círculo igual ou menor ao do espaço usado.
+  Na mesa: contra magia de 5º círculo: precisa de 15 no total, ou seja, 11 ou mais no dado.
 Remover Maldição :: abjuração · 1 ação · alcance toque · V, S · duração instantânea :: Ao seu toque, todas as maldições que afetam uma criatura ou objeto terminam. Se o objeto for um item mágico amaldiçoado, a maldição continua nele, mas a magia quebra a sintonia do portador, que então pode remover ou descartar o item.
   Na mesa: não precisa de teste. Também encerra magias como Rogar Maldição.
-Círculo Mágico :: abjuração · 1 minuto · alcance 3 m · V, S, M (água benta ou pó de prata e ferro de 100 po, consumidos) · duração 1 hora :: Cria um cilindro de 3 m de raio e 6 m de altura. Escolha um ou mais tipos: celestiais, corruptores, elementais, fadas ou mortos-vivos. Uma criatura desses tipos não entra no cilindro por meios não mágicos (para teleportar para dentro, precisa passar em teste de Carisma CD 17), tem desvantagem nos ataques contra quem está dentro, e quem está dentro não pode ser enfeitiçado, amedrontado ou possuído por ela. Você pode inverter o efeito para prender a criatura dentro e proteger quem está fora. Em círculo maior: +1 hora por círculo acima do 3º.
-  Na mesa: leva 1 minuto para conjurar e custa 100 po: é para preparar terreno, descansar em lugar perigoso ou prender um demônio.
 
 == Do 11º para o 12º nível [tabela]
-> De onde vêm os números. No 12º nível o paladino ganha só o Incremento no Valor de Habilidade (Livro do Jogador, tabela O Paladino): +2 em Força. PV: +6 do dado de vida (valor fixo do d10) + 4 de Constituição + 2 do talento Robusto = +12. Se a sua mesa rola o dado, use 132 + 1d10+6 no lugar de 144. Magia nova: a 11ª vaga foi preenchida com Círculo Mágico; troque à vontade em um descanso longo.
+> De onde vêm os números. No 12º nível o paladino ganha só o Incremento no Valor de Habilidade (Livro do Jogador, tabela O Paladino): +2 em Força. Além disso, 2 pontos saíram de Carisma (20 para 18) e foram para Constituição (18 para 20). PV: 132 do 11º nível + 6 do dado de vida (valor fixo do d10) + 5 de Constituição + 2 do talento Robusto = 145, mais 11 porque o modificador de Constituição subiu de +4 para +5 e isso vale 1 PV por nível já conquistado (Livro do Jogador, capítulo 1, Além do 1º Nível) = 156. Se a sua mesa rola o dado, use 143 + 1d10+7 no lugar de 156. Magias: com Carisma +4 o limite continua em 10, então o Círculo Mágico saiu da lista; troque à vontade em um descanso longo.
 Item | Nível 11 | Nível 12
 Nível de paladino | 11 | 12
 Força | 18 (+4) | 20 (+5)
-Pontos de Vida máximos | 132 | 144
+Constituição | 18 (+4) | 20 (+5)
+Carisma | 20 (+5) | 18 (+4)
+Pontos de Vida máximos | 132 | 156
 Dados de Vida | 11d10 | 12d10
 Acerto da Rapieira +2 | 1d20+10 | 1d20+11
 Dano da Rapieira +2 | 2d8+8 | 2d8+9
 Atletismo | +8 | +9
-Teste de resistência de Força (com aura) | +9 | +10
+Teste de resistência de Força (com aura) | +9 | +9 (igual: +1 da Força, -1 da aura)
+Aura de Proteção | +5 | +4
+Sentido Divino | 6 usos | 5 usos
 Cura pelas Mãos | 55 pontos | 60 pontos
-Magias preparadas (fora as de juramento) | 10 | 11
+Magias preparadas (fora as de juramento) | 10 | 10 (igual)
 Capacidade de carga (Força x 7,5 kg) | 135 kg | 150 kg
 Bônus de proficiência | +4 | +4 (igual)
 Espaços de magia | 4/3/3 | 4/3/3 (igual)
-CD das magias e ataque de magia | 17 e +9 | 17 e +9 (igual)
+CD das magias e ataque de magia | 17 e +9 | 16 e +8
 Classe de Armadura | 20 | 20 (igual)
 
 == Equipamento [tabela]
@@ -225,7 +227,7 @@ Símbolo sagrado | Foco de conjuração das magias de paladino.
 Dinheiro | 5.000 po.
 
 == Regras gerais [cartoes]
-Descanso curto (1 hora) :: Gaste Dados de Vida para curar (1d10+4 cada) e recupere o Canalizar Divindade.
+Descanso curto (1 hora) :: Gaste Dados de Vida para curar (1d10+5 cada) e recupere o Canalizar Divindade.
 Descanso longo (8 horas) :: Recupera todos os PV, todos os espaços de magia, Cura pelas Mãos, Sentido Divino, Canalizar Divindade e 6 Dados de Vida. Pode trocar as magias preparadas.
 Cair a 0 PV :: Você fica inconsciente e suas auras desligam. No início de cada turno role 1d20 puro: 10 ou mais é sucesso, 9 ou menos é falha. 3 sucessos estabilizam, 3 falhas matam. 1 natural conta como 2 falhas; 20 natural faz você voltar com 1 PV. Sofrer dano a 0 PV é 1 falha (crítico, 2). Qualquer cura acorda você.
 Condições que você mais vai ver :: Caído: ataques corpo a corpo contra ele têm vantagem; levantar custa metade do deslocamento. Amedrontado: desvantagem em ataques e testes enquanto vê a fonte do medo; não se aproxima dela. Enfeitiçado: não ataca quem o enfeitiçou. Paralisado: não age, falha em Força e Destreza, ataques contra ele têm vantagem e todo acerto a até 1,5 m é crítico. Agarrado: deslocamento 0.
@@ -236,4 +238,4 @@ Cobertura :: Meia: +2 na CA e em Destreza. Três quartos: +5. Total: não pode s
 Fique colado nos aliados: as três auras só alcançam 3 m.
 Guarde espaços de 2º e 3º para Destruição Divina em críticos.
 Use a Sentinela para segurar o inimigo longe dos conjuradores.
-Arma Sagrada contra CA alta: +16 quase não erra.
+Arma Sagrada contra CA alta: +15 quase não erra.
