@@ -32,8 +32,8 @@
 @recurso Espaços de 3º círculo | 3 | volta no descanso longo
 
 == Ataque principal [cartoes]
-Rapieira +2 :: acerto 1d20+11 · dano 2d8+9 :: Acerto: proficiência 4 + Força 5 + arma mágica 2. Dano: 1d8 perfurante da rapieira + 1d8 radiante (Destruição Divina Aprimorada, em todo acerto) + Força 5 + arma 2 + Duelismo 2. Dois ataques por ação de Ataque (Ataque Extra). Crítico no 20 natural: 4d8+9.
-Rapieira +2 com a Égide desperta :: acerto 1d20+13 · dano 2d8+11 :: Só quando você está abaixo da metade da vida (83 PV ou menos). A Égide da Deusa dá +2 no acerto e no dano com a arma. Crítico no 20 natural: 4d8+11. Acima disso, use o ataque normal.
+Rapieira +2 :: acerto 1d20+11 · dano 2d8+9{1d8+9 perfurante; 1d8 radiante} :: Acerto: proficiência 4 + Força 5 + arma mágica 2. Dano: 1d8 perfurante da rapieira + 1d8 radiante (Destruição Divina Aprimorada, em todo acerto) + Força 5 + arma 2 + Duelismo 2. Dois ataques por ação de Ataque (Ataque Extra). Crítico no 20 natural: 4d8+9{2d8+9{1d8+9 perfurante; 1d8 radiante} perfurante; 2d8 radiante}.
+Rapieira +2 com a Égide desperta :: acerto 1d20+13 · dano 2d8+11{1d8+11 perfurante; 1d8 radiante} :: Só quando você está abaixo da metade da vida (83 PV ou menos). A Égide da Deusa dá +2 no acerto e no dano com a arma. Crítico no 20 natural: 4d8+11{2d8+11 perfurante; 2d8 radiante}. Acima disso, use o ataque normal.
 
 == Testes de resistência [tabela]
 > ● = proficiente. Use sempre a coluna "Com sua aura" enquanto estiver consciente: a Aura de Proteção soma seu Carisma (+4) em todos os seus testes de resistência. Aliados a até 3 m de você também ganham +4 nos deles.
@@ -78,11 +78,11 @@ Imunidades :: doenças (Saúde Divina), não pode ser amedrontado (Aura de Corag
 == Tabela de dano da Rapieira +2 [tabela]
 > Acerto: 1d20+11. Tipos de dano: 1d8 é perfurante (a lâmina), o +9 é perfurante, todo o resto é radiante. No crítico você dobra todos os dados (arma, radiante e Destruição Divina), mas não o +9.
 Situação | Dano normal | Dano no crítico (20 natural)
-Ataque comum (sem gastar nada) | 2d8+9 | 4d8+9
-+ Destruição Divina, espaço de 1º círculo | 4d8+9 | 8d8+9
-+ Destruição Divina, espaço de 2º círculo | 5d8+9 | 10d8+9
-+ Destruição Divina, espaço de 3º círculo | 6d8+9 | 12d8+9
-Alvo é morto-vivo ou corruptor (só quando usar Destruição Divina) | some 1d8 | some 2d8
+Ataque comum (sem gastar nada) | 2d8+9{1d8+9 perfurante; 1d8 radiante} | 4d8+9{2d8+9{1d8+9 perfurante; 1d8 radiante} perfurante; 2d8 radiante}
++ Destruição Divina, espaço de 1º círculo | 4d8+9{1d8+9 perfurante; 3d8 radiante} | 8d8+9{2d8+9 perfurante; 6d8 radiante}
++ Destruição Divina, espaço de 2º círculo | 5d8+9{1d8+9 perfurante; 4d8 radiante} | 10d8+9{2d8+9 perfurante; 8d8 radiante}
++ Destruição Divina, espaço de 3º círculo | 6d8+9{1d8+9 perfurante; 5d8 radiante} | 12d8+9{2d8+9 perfurante; 10d8 radiante}
+Alvo é morto-vivo ou corruptor (só quando usar Destruição Divina) | some 1d8{1d8 radiante} | some 2d8{2d8 radiante}
 
 == Somas extras de magias [tabela]
 > Ação bônus antes de atacar. Todas exigem concentração: só uma ativa por vez. As três "destruições/marca" valem só para o próximo acerto; o Auxílio Divino vale para todos os acertos durante 1 minuto.
@@ -96,14 +96,14 @@ Auxílio Divino (1º), em todo acerto | 1d4 radiante | 2d4
 == Página de combate [cartoes]
 > O que rolar em cada situação.
 Exemplo de turno forte :: Ação bônus: Marca da Punição (gasta 1 espaço de 2º). Ação: Ataque, dois golpes de 1d20+11.
-  1º acerto com Destruição Divina de 3º: 6d8+9, mais 2d6 da Marca.
-  2º acerto sem gastar nada: 2d8+9.
-  Se o 1º fosse crítico: 12d8+9, mais 4d6 da Marca.
+  1º acerto com Destruição Divina de 3º: 6d8+9{1d8+9 perfurante; 5d8 radiante}, mais 2d6 da Marca.
+  2º acerto sem gastar nada: 2d8+9{1d8+9 perfurante; 1d8 radiante}.
+  Se o 1º fosse crítico: 12d8+9{2d8+9 perfurante; 10d8 radiante}, mais 4d6 da Marca.
 Destruição Divina: como funciona :: Você decide depois de saber que acertou (e depois de ver se foi crítico). Guarde espaços para os críticos.
   Não gasta ação nenhuma, só o espaço de magia.
   Só em ataque corpo a corpo com arma. Pode usar uma vez em cada acerto, inclusive no ataque de reação da Sentinela.
   Dano extra: 2d8 no 1º círculo, +1d8 por círculo acima. O 1d8 radiante da versão Aprimorada já está somado na tabela.
-Sentinela (talento): sua reação :: Ataque de oportunidade: quando um inimigo sai do seu alcance (1,5 m), você ataca com a reação: 1d20+11, dano 2d8+9.
+Sentinela (talento): sua reação :: Ataque de oportunidade: quando um inimigo sai do seu alcance (1,5 m), você ataca com a reação: 1d20+11, dano 2d8+9{1d8+9 perfurante; 1d8 radiante}.
   Se esse ataque acertar, o deslocamento do inimigo vira 0 até o fim do turno. Ele fica preso ao seu lado.
   Inimigos provocam seu ataque de oportunidade mesmo usando Desengajar.
   Quando uma criatura a até 1,5 m de você atacar outro alvo que não você (e esse alvo não tiver Sentinela), você pode usar a reação para dar um ataque corpo a corpo nela.
@@ -205,7 +205,7 @@ Carisma | 20 (+5) | 18 (+4)
 Pontos de Vida máximos | 132 | 168
 Dados de Vida | 11d10 | 12d10
 Acerto da Rapieira +2 | 1d20+10 | 1d20+11
-Dano da Rapieira +2 | 2d8+8 | 2d8+9
+Dano da Rapieira +2 | 2d8+8 | 2d8+9{1d8+9 perfurante; 1d8 radiante}
 Atletismo | +8 | +9
 Teste de resistência de Força (com aura) | +9 | +9 (igual: +1 da Força, -1 da aura)
 Aura de Proteção | +5 | +4
@@ -223,7 +223,7 @@ Classe de Armadura | 20 | 22, com a Égide da Deusa
 Item | O que faz
 Rapieira +2 | Arma marcial, acuidade, 1d8 perfurante. Mágica: +2 no acerto e no dano. Com Força e Destreza à escolha, você usa Força (+5).
 Armadura de Talas | Armadura pesada, CA base 17, exige Força 15, desvantagem em Furtividade. Não soma Destreza.
-Égide da Deusa | Armadura (escudo), lendário, exige sintonização. Um escudo cravejado de pedras preciosas, representando o busto da Deusa das Lágrimas. Reage quando seu portador está em perigo. +2 de bônus na CA e +2 de Constituição (já somados). Quando seus pontos de vida caem abaixo da metade (83 PV ou menos): resistência a dano cortante, concussivo e perfurante (você sofre só metade) e +2 nas jogadas de ataque e de dano com a sua arma (1d20+13 e 2d8+11).
+Égide da Deusa | Armadura (escudo), lendário, exige sintonização. Um escudo cravejado de pedras preciosas, representando o busto da Deusa das Lágrimas. Reage quando seu portador está em perigo. +2 de bônus na CA e +2 de Constituição (já somados). Quando seus pontos de vida caem abaixo da metade (83 PV ou menos): resistência a dano cortante, concussivo e perfurante (você sofre só metade) e +2 nas jogadas de ataque e de dano com a sua arma (1d20+13 e 2d8+11{1d8+11 perfurante; 1d8 radiante}).
 Colar de Adaptação | Item maravilhoso, incomum, exige sintonização. Você respira normalmente em qualquer ambiente e tem vantagem em testes de resistência contra gases e vapores nocivos (névoa mortal, névoa fétida, venenos inalados e o sopro de alguns dragões).
 Símbolo sagrado | Foco de conjuração das magias de paladino.
 Dinheiro | 5.000 po.
