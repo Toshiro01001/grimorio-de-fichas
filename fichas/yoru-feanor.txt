@@ -1,0 +1,104 @@
+@sistema tormenta
+@nome Yoru Fëanor
+@linha Arcanista 12 · Humano
+@jogador Rodrigo T. Junior
+@campo Origem | Estudioso
+@campo Divindade | Tanna-Toh
+@campo Nível | 12
+@campo Tamanho | Médio
+@campo Altura e peso | 1,70 m · 56 kg
+@atributo FOR | Força | 8 | -1
+@atributo DES | Destreza | 8 | -1
+@atributo CON | Constituição | 16 | +3
+@atributo INT | Inteligência | 30 | +10
+@atributo SAB | Sabedoria | 14 | +2
+@atributo CAR | Carisma | 8 | -1
+@numero Defesa | 9 | 10 + Destreza -1 (sem armadura)
+@numero Deslocamento | 9 m | 6 quadrados
+@numero Teste de resistência das magias | 26 | 10 + metade do nível + Inteligência
+@numero Atributo-chave | Inteligência | +10
+@recurso PV · Pontos de vida | 66
+@recurso PM · Pontos de mana | 108
+
+== Limite de magia [cartoes]
+Limite de PM por turno :: 15 PM :: Você pode gastar no máximo 15 pontos de mana em uma mesma magia por turno.
+
+== Perícias treinadas [tabela]
+> As demais perícias ficam em +5 (metade do nível +6 e o modificador do atributo). Perícia | Total | Atributo
+Conhecimento | +26 | INT
+Guerra | +24 | INT
+Investigação | +24 | INT
+Misticismo | +24 | INT
+Ofício (escriba) | +20 | INT
+Vontade | +22 | SAB
+Fortitude | +17 | CON
+Percepção | +14 | SAB
+Iniciativa | +13 | DES
+Reflexos | +11 | DES
+Cura | +8 | SAB
+Intuição | +8 | SAB
+Sobrevivência | +8 | SAB
+
+== Poderes de classe [lista]
+Poder Mágico :: 9 PM por nível de Arcanista
+Conhecimento Mágico ::
+Escriba Arcano :: Exige ser mago e treinado em Ofício (escriba), que agora consta nas perícias treinadas.
+Aumento de atributo ::
+
+== Poderes de magia [lista]
+Magia Ilimitada ::
+Magia Acelerada ::
+Vontade de Ferro ::
+Trama Célere ::
+Magia Ampliada ::
+Magia Discreta ::
+Sortudo ::
+
+== Poderes concedidos (Tanna-Toh) [lista]
+Voz da Civilização ::
+Palpite Fundamentado ::
+Mente Analítica ::
+
+== Magias de 1º círculo (1 PM) [lista]
+Armadura Arcana ::
+Explosão de Chamas ::
+Vitalidade Fantasma ::
+Raio do Enfraquecimento ::
+Adaga Mental ::
+Aviso ::
+Visão Mística ::
+Primor Atlético ::
+Queda Suave ::
+
+== Magias de 2º círculo (3 PM) [lista]
+Camuflagem Ilusória ::
+Bola de Fogo ::
+Dissipar Magia ::
+Velocidade ::
+Relâmpago ::
+
+== Magias de 3º círculo (6 PM) [lista]
+Lendas e Histórias ::
+Contato Extraplanar ::
+Voo ::
+
+== Inventário [lista]
+Livro aprimorado :: +2 em Conhecimento
+Pergaminho de Salto Dimensional ::
+Mochilão ::
+Corda de alpinismo ::
+Pé de cabra ::
+Cantil ::
+Saco de dormir ::
+Lampião ::
+3x Essência de Mana :: cada uma devolve 1d4 PM
+5x Bálsamo restaurador :: cada um cura 2d4 PV
+5x Sopa de peixe ::
+
+== Tesouro [tabela]
+Moeda | Quantia
+Tibares (T$) | 3.100
+Tibares de ouro (TO) | 1.000
+
+== Personalidade [cartoes]
+Credo :: Estudiosa de Tanna-Toh :: Sempre falar a verdade e ser honesta. Sempre buscar por mais conhecimento.

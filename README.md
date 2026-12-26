@@ -1,50 +1,69 @@
 # Grimório de Fichas
 
-Minhas fichas de RPG num lugar só, prontas para usar na mesa: abro a ficha no celular, toco no dado e o site rola para mim.
+Fiz este site para mim e para os meus amigos montarmos e usarmos nossas fichas de RPG sem folhear livro na mesa. Ele faz as contas de cada sistema, guarda a ficha e rola os dados.
 
 **Abrir o site:** https://toshiro01001.github.io/grimorio-de-fichas/
 
-![A estante com as fichas](docs/estante.jpg)
+![A página inicial](docs/inicio.jpg)
 
 ## O que tem aqui
 
-- **Aarão Rendal**, Paladino 12 (D&D 5ª edição)
-- **Guto Orlov**, Bárbaro 20 (D&D 5ª edição)
-- **Murilo Pinheiro**, Especialista NEX 5% (Ordem Paranormal)
+Quatro sistemas, cada um com as próprias regras e o próprio visual:
 
-Cada sistema tem o seu visual: pergaminho para D&D, dossiê com tarja vermelha para Ordem Paranormal.
+- **D&D 5ª edição**, com o Livro do Jogador, o Xanathar e a Tasha
+- **Tormenta20**
+- **Ordem Paranormal**, com o Sobrevivendo ao Horror
+- **Candela Obscura**, que não usa d20
 
-Na estante, cada ficha é uma carta que brilha quando inclino. Os dados rolam em 3D e param com o número sorteado virado para a frente. Dá para virar cada carta para ver os números no verso, arremessar os dados numa mesa com física e, nas fichas de Ordem Paranormal, revelar a foto de arquivo passando o cursor. Em aparelho fraco ou com "menos movimento" ligado, o site troca tudo isso por uma versão parada e leve.
+Em cada sistema dá para:
 
-| Ficha de D&D | Ficha de Ordem Paranormal | No celular |
+- **Montar uma ficha** passo a passo. O site só oferece as raças, classes e opções que existem naquele jogo e calcula os números sozinho.
+- **Consultar** magias, rituais, poderes, talentos, equipamento e regras, com busca.
+- **Usar a ficha na mesa**: gastar pontos de magia, marcar espaços de magia, rolar dados em 3D e anotar.
+
+Quem mestra troca para o modo Mestre e vê também os monstros e as ameaças.
+
+| Minhas Fichas | Ficha de Tormenta | Ficha de Ordem Paranormal |
 |---|---|---|
-| ![Ficha do Aarão](docs/ficha-dnd.jpg) | ![Ficha do Murilo](docs/ficha-op.jpg) | ![Ficha no celular](docs/celular.jpg) |
+| ![As pastas por sistema](docs/minhas-fichas.jpg) | ![Magias na ficha de Tormenta](docs/ficha-tormenta.jpg) | ![Ficha de Ordem Paranormal](docs/ficha-ordem.jpg) |
+
+| Escolher o sistema | No celular |
+|---|---|
+| ![Para qual sistema](docs/montar.jpg) | ![Ficha de D&D no celular](docs/celular.jpg) |
 
 ## Como usar
 
-**Se você só quer ver uma ficha**
+**Se você só quer montar uma ficha**
 
 1. Abra o site.
-2. Toque na ficha que quiser.
-3. Toque em qualquer botão vermelho de dado (por exemplo `1d20+5`). O resultado aparece no pé da tela.
+2. Abra **Minhas Fichas**, toque em **Criar ficha** e escolha o sistema.
+3. Siga os passos e, no fim, guarde a ficha.
+4. A ficha aparece em **Minhas Fichas**, dentro da pasta do sistema.
+
+Sem conta, a ficha fica guardada só naquele aparelho. Com conta (botão **Criar conta**, no alto), ela aparece em todos os seus aparelhos.
 
 **Se você quer entender como funciona**
 
-- A estante lista as fichas. Cada ficha é um arquivo de texto simples, na pasta `fichas/`.
-- O site lê esse texto e monta a página: atributos, números, "Na mesa" e as seções.
-- A **Oficina** é onde eu crio e edito fichas. Ela pede a minha entrada, então visitante só lê.
+- A ficha é dividida em abas: visão geral, atributos, perícias, ataques, poderes, magias, equipamento, histórico e anotações.
+- Na aba de magias, o botão **Adicionar** de cada círculo mostra só as magias daquele círculo que a sua classe pode usar. Lançar desconta os pontos da ficha.
+- As listas grandes mostram 40 itens por vez e trazem mais conforme você rola a página. A busca enxerga a lista inteira.
+- Em **Configurações** dá para trocar o fundo, o movimento e as cores. Quem prefere menos movimento recebe a versão parada.
 
 **Se você programa**
 
 - Página única em React, compilada com Vite. Aqui fica só a página compilada; o código-fonte fica em um repositório privado.
-- A névoa do topo é um shader em WebGL2, sem biblioteca.
-- As fichas criadas na Oficina ficam em um banco Supabase, com regras de acesso por linha. O site conversa com ele sem biblioteca.
-- A página tem política de segurança de conteúdo (CSP): só carrega arquivos do próprio site e só conversa com o servidor das fichas.
+- Cada página é baixada só quando é aberta. Os fundos animados são shaders em WebGL e param sozinhos se o aparelho não der conta.
+- As contas e o que cada uma guarda ficam em um banco Supabase, com regra de acesso por linha: cada conta só lê e só altera o que é dela. O site conversa com ele sem biblioteca, com tempo limite em toda chamada.
+- A página tem política de segurança de conteúdo (CSP): só carrega arquivos do próprio site e só conversa com o servidor das contas.
+
+## Sobre o texto das regras
+
+Os números, as fórmulas e os dados de jogo vêm dos livros. A explicação de cada magia, poder e regra foi escrita por mim, com as minhas palavras, mantendo o sentido original, e traz a página do livro para quem quiser conferir. O site não reproduz o texto nem as ilustrações dos livros.
 
 ## Créditos e licenças
 
-As licenças das bibliotecas e as notas das fontes e texturas estão na pasta `licencas/`. As fontes dos títulos vêm do Inverse for Designers e não são de licença aberta: não copie os arquivos de fonte deste repositório.
+As licenças das bibliotecas e as notas das fontes, texturas e componentes estão na pasta `licencas/`. As fontes dos títulos vêm do Inverse for Designers e não são de licença aberta: não copie os arquivos de fonte deste repositório.
 
-D&D e Ordem Paranormal pertencem aos seus donos. Este é um projeto de fã, sem fins comerciais.
+D&D, Tormenta20, Ordem Paranormal e Candela Obscura pertencem aos seus donos. Este é um projeto de fã, sem fins comerciais.
 
 Feito por Rodrigo Terroso Junior · [M1L! | RTJ](https://mileumalinhas.com.br)

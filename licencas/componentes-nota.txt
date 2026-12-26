@@ -7,6 +7,8 @@ Os dados 3D foram feitos à mão para este site, com three.js.
 Mesa de dados com física: "Physics Drop", do GetLayers, com matter-js.
 Retrato de arquivo da ficha de Ordem Paranormal: "Dither Reveal", do GetLayers.
 Título em brasas do topo: "Particle Type", variante Ember, do GetLayers.
-Cursor do site: "Dot & Ring", da ferramenta Custom Cursors do GetLayers.
+Fundos animados (shaders, fumaça, céu com nuvens) e grão de papel: ferramentas do GetLayers.
+Atalhos do celular: "Floating Dock", do ProfitizeBuild, com a biblioteca motion.
+Pastas de vidro de Minhas Fichas: "Glass Folder", do ProfitizeBuild.
 Todos foram adaptados para este site. O código-fonte fica no repositório privado; aqui vai só a página compilada.
 Revisão de estilo com o método "unslop", de Damir Sokolovsky (licença CC BY 4.0).
